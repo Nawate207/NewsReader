@@ -15,7 +15,7 @@
   const TIMEOUT_MS = 120000;
   const FETCH_LABEL = 'ニュースを取得';
   const MAX_BYTES = 20 * 1024 * 1024;
-  const MAX_PER_SOURCE = 20;
+  const MAX_PER_SOURCE = 50;
   const MAX_PER_CATEGORY = 1000;
   const MAX_SUMMARY = 400;
 

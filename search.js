@@ -3,7 +3,7 @@
 
   const KEY_URL = 'xsearch.endpoint';
   const KEY_SAVED = 'xsearch.saved';
-  const MAX_SAVED = 50;
+  const MAX_SAVED = 1000;
   const PARAMETERS = ['p', 'md', 'results', 'mtype', 'start', 'oldestTweetId', 'since', 'until'];
   const TIMEOUT_MS = 120000;
   const MAX_RESPONSE = 20 * 1024 * 1024;
